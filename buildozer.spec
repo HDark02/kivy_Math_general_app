@@ -11,17 +11,17 @@ source.include_exts = py,kv,png,jpg,jpeg,atlas,txt,json,ttf
 
 version = 1.0
 
-requirements = python3, kivy==2.3.1, kivymd==1.1.1, mpmath==1.4.1, sympy==1.14.0
+requirements = python3, kivy==2.3.0, kivymd==2.0.1.dev, mpmath, sympy
 
 presplash.filename = mathafro_icon.png
 icon.filename = mathafro_icon.png
 
 orientation = portrait
 # change the major version of python used by the app
-osx.python_version = 3.10.5
+osx.python_version = 3.11.5
 
 # Kivy version to use
-osx.kivy_version = 1.9.1
+osx.kivy_version = 2.3.0
 
 #
 # Android specific
@@ -238,7 +238,7 @@ android.accept_sdk_license = True
 
 # (list) The Android archs to build for, choices: armeabi-v7a, arm64-v8a, x86, x86_64
 # In past, was `android.arch` as we weren't supporting builds for multiple archs at the same time.
-android.archs = armeabi-v7a
+android.archs = arm64-v8a
 
 # (int) overrides automatic versionCode computation (used in build.gradle)
 # this is not the same as app version and should only be edited if you know what you're doing
