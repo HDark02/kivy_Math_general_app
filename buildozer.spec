@@ -11,7 +11,7 @@ source.include_exts = py,kv,png,jpg,jpeg,atlas,txt,json,ttf
 
 version = 1.0
 
-requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,sympy
+requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,sympy==1.14
 
 presplash.filename = mathafro_icon.png
 icon.filename = mathafro_icon.png
