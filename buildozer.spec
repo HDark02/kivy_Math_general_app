@@ -11,7 +11,7 @@ source.include_exts = py,kv,png,jpg,jpeg,atlas,txt,json,ttf
 
 version = 1.0
 
-requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,sympy==1.14
+requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,mpmath>=0.19,sympy
 
 presplash.filename = mathafro_icon.png
 icon.filename = mathafro_icon.png
@@ -50,7 +50,7 @@ android.presplash_color = black
 # (list) Permissions
 # (See https://python-for-android.readthedocs.io/en/latest/buildoptions/#build-options-1 for all the supported syntaxes and properties)
 #android.permissions = android.permission.INTERNET, (name=android.permission.WRITE_EXTERNAL_STORAGE;maxSdkVersion=18)
-android.permissions = READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, POST_NOTIFICATIONS, WAKE_LOCK
+#android.permissions = READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, POST_NOTIFICATIONS, WAKE_LOCK
 # (list) features (adds uses-feature -tags to manifest)
 #android.features = android.hardware.usb.host
 android.manifest.application_attributes = android:requestLegacyExternalStorage="true"
