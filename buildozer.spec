@@ -11,17 +11,17 @@ source.include_exts = py,kv,png,jpg,jpeg,atlas,txt,json,ttf
 
 version = 1.0
 
-requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,mpmath, sympy
+requirements = python3,kivy==2.3.1,kivymd==1.2.0,pillow,sympy
 
 presplash.filename = mathafro_icon.png
 icon.filename = mathafro_icon.png
 
 orientation = portrait
 # change the major version of python used by the app
-osx.python_version = 3.11.5
+osx.python_version = 3.10.5
 
 # Kivy version to use
-osx.kivy_version = 2.3.0
+osx.kivy_version = 2.3.1
 
 #
 # Android specific
